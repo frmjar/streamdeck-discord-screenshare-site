@@ -84,7 +84,7 @@ More help on the [support page](https://frmjar.github.io/streamdeck-discord-scre
 
 ## Notes and limitations
 
-- The plugin shares an entire screen, not a window or an application.
+- The default source shares an entire screen. The optional game source shares the active game through Discord's Applications tab.
 - Discord must be running and you must be connected to a voice channel.
 - Discord's interface can change between versions. If a button is not found, update the plugin.
 - Windows only; there is no macOS version.
