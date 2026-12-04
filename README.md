@@ -1,6 +1,6 @@
 # Screen Share for Discord
 
-**Stream Deck plugin for Windows that shares the exact monitor you choose in Discord with a single key press.**
+**Stream Deck plugin for Windows that shares the exact monitor or running game you choose in Discord with a single key press.**
 
 **Website:** <https://frmjar.github.io/streamdeck-discord-screenshare-site/>  
 **Marketplace:** [Elgato Marketplace](https://marketplace.elgato.com/stream-deck/plugins) · **€3.99**  
@@ -22,7 +22,7 @@ Screen Share for Discord turns that into one key press. It also fixes two relate
 
 ## Features
 
-- **One key per monitor.** Choose the screen once in the key settings; every press shares exactly that monitor.
+- **One key per monitor or game.** Choose the screen or game once in the key settings; every press shares exactly that source.
 - **Live status on the key.** `LIVE` while sharing, `Share` when idle — updated every few seconds, even if you stop the stream from Discord.
 - **Switch without cutting the stream.** Press another screen key and Discord changes the source; viewers never see the stream end.
 - **Never stops on a failed switch.** If Discord cannot complete the change, the current stream keeps running.
