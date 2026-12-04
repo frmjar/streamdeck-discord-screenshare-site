@@ -53,7 +53,7 @@ Create one key per monitor if you switch often. The action is available in the a
 
 ## Key settings
 
-- **Source** — a specific screen, or the active game.
+- **Source** - a specific screen, or a running game (even in the background).
 - **Screen** — the monitor to share, shown with its resolution.
 - **Game** — optional name for the game source. Empty = auto-detect.
 - **On press** — toggle share/stop, share only, or stop only.
@@ -84,7 +84,7 @@ More help on the [support page](https://frmjar.github.io/streamdeck-discord-scre
 
 ## Notes and limitations
 
-- The default source shares an entire screen. The optional game source shares the active game through Discord's Applications tab.
+- The default source shares an entire screen. The optional game source shares a running game through Discord's Applications tab, even when it is in the background.
 - Discord must be running and you must be connected to a voice channel.
 - Discord's interface can change between versions. If a button is not found, update the plugin.
 - Windows only; there is no macOS version.
