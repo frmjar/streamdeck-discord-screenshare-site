@@ -29,7 +29,7 @@ Screen Share for Discord turns that into one key press. It also fixes two relate
 - **Works with Discord in the foreground, minimized or hidden in the tray.** Discord is restored, focused and returned to its previous state automatically.
 - **Restores your window and focus.** The window you had in front gets the focus back.
 - **Does not change your voice channel.** It always uses the channel you are already in.
-- **Optional game source.** Share the active game instead of a monitor. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.
+- **Optional game source.** Share a running game even when it is in the background. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.
 - **Custom key text.** Automatic, or your own text with `{screen}`, `{state}` and `\n`.
 - **No account, no OAuth, no telemetry.** It drives Discord's own interface and collects nothing.
 
