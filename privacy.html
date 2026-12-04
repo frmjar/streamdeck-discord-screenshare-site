@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Privacy Policy — Screen Share for Discord</title>
+		<meta name="description" content="Privacy policy for the Screen Share for Discord Stream Deck plugin." />
+		<link rel="icon" href="app-icon.png" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<header class="site">
+				<a class="brand" href="index.html">
+					<img src="app-icon.png" alt="" width="48" height="48" />
+					Screen Share for Discord
+				</a>
+				<nav>
+					<a href="index.html">Home</a>
+					<a href="support.html">Support</a>
+					<a href="privacy.html" aria-current="page">Privacy</a>
+				</nav>
+			</header>
+
+			<div class="hero">
+				<div class="kicker">Legal</div>
+				<h1>Privacy Policy</h1>
+				<p class="lead">Effective date: December 4, 2026</p>
+			</div>
+
+			<section>
+				<p>
+					Screen Share for Discord does not collect, store, transmit, or sell personal data.
+					There is no account, no sign-in, no analytics, and no telemetry.
+				</p>
+			</section>
+
+			<section>
+				<h2>What the plugin accesses</h2>
+				<p>
+					The plugin controls the Discord desktop app you already have installed, through
+					Windows UI Automation, to open the screen picker, select a monitor and press the
+					stream button. It does not read your Discord token, credentials, messages or
+					friends list, and it never connects to Discord's API.
+				</p>
+				<p>It reads the list of monitors from Windows to show each screen's label and resolution.</p>
+			</section>
+
+			<section>
+				<h2>Local files</h2>
+				<p>The plugin writes diagnostic files inside its own plugin folder:</p>
+				<ul>
+					<li><code>logs/helper.log</code> — technical messages used to diagnose problems.</li>
+					<li><code>logs/state.txt</code> — whether a stream was active, so the key can show the correct state while Discord is hidden.</li>
+					<li><code>logs/uia-*.txt</code> — only when you press <strong>UIA diagnostics</strong>; it contains a snapshot of Discord's UI elements, which may include channel or server names visible on screen.</li>
+				</ul>
+				<p>
+					These files stay on your computer. You can delete the plugin's <code>logs</code>
+					folder at any time. They are never uploaded automatically.
+				</p>
+			</section>
+
+			<section>
+				<h2>Third-party services</h2>
+				<p>
+					The plugin interacts with the Discord desktop app that you already have installed.
+					Your use of Discord is governed by Discord's own terms and privacy policy. Purchases
+					are processed by Elgato Marketplace and Stripe; their policies apply to the payment.
+				</p>
+			</section>
+
+			<section>
+				<h2>Changes</h2>
+				<p>
+					If this policy changes, the updated version will be published at this URL with a new
+					effective date.
+				</p>
+			</section>
+
+			<section>
+				<h2>Contact</h2>
+				<p>
+					Questions about this policy:
+					<a href="mailto:frmjar@gmail.com">frmjar@gmail.com</a>
+				</p>
+			</section>
+
+			<footer>
+				<p>© 2026 frmjar. Screen Share for Discord is a plugin for Elgato Stream Deck.</p>
+				<p>Not affiliated with or endorsed by Elgato, CORSAIR or Discord Inc.</p>
+			</footer>
+		</div>
+	</body>
+</html>

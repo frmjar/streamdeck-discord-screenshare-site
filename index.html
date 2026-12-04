@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Screen Share for Discord — Stream Deck plugin</title>
+		<meta
+			name="description"
+			content="Screen Share for Discord is a Stream Deck plugin that shares the exact monitor you choose, with one key press. Works with Discord visible, minimized or hidden in the tray."
+		/>
+		<link rel="icon" href="app-icon.png" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<header class="site">
+				<a class="brand" href="index.html">
+					<img src="app-icon.png" alt="" width="48" height="48" />
+					Screen Share for Discord
+				</a>
+				<nav>
+					<a href="index.html" aria-current="page">Home</a>
+					<a href="support.html">Support</a>
+					<a href="privacy.html">Privacy</a>
+				</nav>
+			</header>
+
+			<div class="hero">
+				<div class="kicker">Stream Deck plugin · Windows</div>
+				<h1>The exact screen.<br />One key.</h1>
+				<p class="lead">
+					Discord can start a stream, but it cannot choose the monitor. Screen Share for
+					Discord shares the screen you assign to each key — and switching screens never
+					stops the stream. Works with Discord visible, minimized or hidden in the tray.
+				</p>
+				<p class="price"><strong>€3.99</strong> · one-time purchase on Elgato Marketplace</p>
+				<div class="links">
+					<a class="button primary" href="https://marketplace.elgato.com/stream-deck/plugins">Get it on Marketplace</a>
+					<a class="button" href="support.html">Support</a>
+					<a class="button" href="privacy.html">Privacy policy</a>
+				</div>
+			</div>
+
+			<section id="screenshots">
+				<h2>What it looks like</h2>
+				<div class="shots">
+					<figure>
+						<img src="docs/thumbnail.png" alt="Screen Share for Discord: three Stream Deck keys, one per monitor" />
+						<figcaption>One key per monitor, with live status on the key.</figcaption>
+					</figure>
+					<figure>
+						<img src="docs/gallery-1.png" alt="Three keys with the resolution of each monitor" />
+						<figcaption>Assign each key to a physical monitor once.</figcaption>
+					</figure>
+					<figure>
+						<img src="docs/gallery-2.png" alt="Property inspector with the monitor settings" />
+						<figcaption>Choose the screen in the key settings; the key remembers it.</figcaption>
+					</figure>
+					<figure>
+						<img src="docs/gallery-3.png" alt="Switching screens without cutting the stream" />
+						<figcaption>Switch screens without ending the stream.</figcaption>
+					</figure>
+				</div>
+			</section>
+
+			<section id="features">
+				<h2>What it does</h2>
+				<ul>
+					<li><strong>One key per monitor.</strong> Pick the screen once in the key settings; every press shares exactly that monitor.</li>
+					<li><strong>Switch without cutting the stream.</strong> If you are already sharing another screen, Discord swaps the source; viewers never see a cut.</li>
+					<li><strong>Live state on the key.</strong> <code>LIVE</code> while sharing, <code>Share</code> when idle, updated every few seconds even if you stop the stream from Discord.</li>
+					<li><strong>Works minimized or hidden.</strong> Discord can be in the foreground, minimized, or hidden in the system tray.</li>
+					<li><strong>Stable binding.</strong> Keys are bound to the physical monitor, not to the <code>DISPLAYn</code> number, so Windows renumbering after a reboot does not move them to another screen.</li>
+					<li><strong>Never stops on a failed switch.</strong> If Discord cannot complete a screen change, the current stream keeps running instead of being stopped.</li>
+					<li><strong>Safe fallback.</strong> It never presses Disconnect or opens the sound panel by mistake.</li>
+					<li><strong>Optional game source.</strong> Share the active game instead of a monitor, auto-detected from known launcher paths or by name.</li>
+					<li><strong>Custom key text.</strong> Automatic, or your own text with <code>{screen}</code>, <code>{state}</code> and <code>\n</code>.</li>
+					<li><strong>No account or telemetry.</strong> No OAuth, tokens or permissions; it drives Discord's own interface.</li>
+				</ul>
+			</section>
+
+			<section id="requirements">
+				<h2>Requirements</h2>
+				<ul>
+					<li>Windows 10 or 11.</li>
+					<li>Stream Deck 7.1 or later.</li>
+					<li>Discord desktop app (Stable, PTB or Canary) and an active voice channel.</li>
+					<li>.NET Framework 4.8 (included with supported Windows versions).</li>
+				</ul>
+				<div class="note">
+					The plugin controls Discord's interface through Windows UI Automation. It does not
+					use your Discord account, OAuth, tokens or extra permissions.
+				</div>
+			</section>
+
+			<section id="install">
+				<h2>Install and use</h2>
+				<ol>
+					<li>Install the plugin from Elgato Marketplace.</li>
+					<li>Drag <strong>Share Screen</strong> onto a key.</li>
+					<li>Open the key settings and choose the monitor you want to share.</li>
+					<li>Join a Discord voice channel.</li>
+					<li>Press the key. Discord's picker opens, the monitor is selected and Go Live is pressed automatically.</li>
+					<li>Press the active key again to stop, or press another screen key to switch.</li>
+				</ol>
+				<p>
+					Create one key per monitor if you switch often. The action is also available in the
+					Stream Deck actions list for any profile.
+				</p>
+			</section>
+
+			<section id="settings">
+				<h2>Key settings</h2>
+				<ul>
+					<li><strong>Source</strong>: a specific screen, or the active game.</li>
+					<li><strong>Screen</strong>: the monitor to share, with its resolution; stored as a stable monitor id.</li>
+					<li><strong>Game</strong>: optional name for the game source. Empty = auto-detect.</li>
+					<li><strong>On press</strong>: toggle share/stop, share only, or stop only.</li>
+					<li><strong>Text</strong>: custom key text. Supports <code>{screen}</code>, <code>{state}</code> and <code>\n</code>.</li>
+					<li><strong>Label</strong> (advanced): exact label Discord uses for the screen, if it differs.</li>
+					<li><strong>Timeout</strong> (advanced): how long to wait for Discord's picker.</li>
+				</ul>
+			</section>
+
+			<section id="troubleshooting">
+				<h2>Troubleshooting</h2>
+				<ul>
+					<li><strong>Discord offline</strong>: open the Discord desktop app and sign in.</li>
+					<li><strong>Join a voice call</strong>: screen sharing only works inside a voice channel or call.</li>
+					<li><strong>Screen unavailable</strong>: the monitor is disconnected or was moved to another port. Open the key settings and choose it again.</li>
+					<li><strong>No share button / picker failed</strong>: Discord may have changed its interface. Update the plugin; if it persists, send the diagnostics from the property inspector.</li>
+					<li><strong>Nothing happens</strong>: make sure Stream Deck and Discord run as the same Windows user and with the same privilege level (both normal, or both elevated).</li>
+				</ul>
+				<p>More help on the <a href="support.html">support page</a>.</p>
+			</section>
+
+			<section id="notes">
+				<h2>Notes</h2>
+				<ul>
+					<li>The plugin shares an entire screen, not a window or an application.</li>
+					<li>Discord must be running and you must be connected to a voice channel.</li>
+					<li>Not affiliated with, endorsed by or sponsored by Discord Inc. Discord is a trademark of Discord Inc.</li>
+					<li>Stream Deck and Elgato are trademarks of CORSAIR Memory, Inc.</li>
+				</ul>
+			</section>
+
+			<footer>
+				<p>© 2026 frmjar. Screen Share for Discord is a plugin for Elgato Stream Deck.</p>
+				<p>Not affiliated with or endorsed by Elgato, CORSAIR or Discord Inc.</p>
+				<p><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a></p>
+			</footer>
+		</div>
+	</body>
+</html>
