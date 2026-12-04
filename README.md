@@ -1,41 +1,108 @@
-# Screen Share for Discord — website
+# Screen Share for Discord
 
-**Website:** <https://frmjar.github.io/streamdeck-discord-screenshare-site/>
+**Stream Deck plugin for Windows that shares the exact monitor you choose in Discord with a single key press.**
 
-Static support and privacy site for the **Screen Share for Discord** Stream Deck plugin.
+**Website:** <https://frmjar.github.io/streamdeck-discord-screenshare-site/>  
+**Marketplace:** [Elgato Marketplace](https://marketplace.elgato.com/stream-deck/plugins) · **€3.99**  
+**Support:** [support page](https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html)  
+**Privacy:** [privacy policy](https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html)
 
-- `index.html` — product overview, features, requirements, install and key settings.
-- `support.html` — quick start, troubleshooting, reporting, purchases and refunds.
-- `privacy.html` — privacy policy.
-- `404.html` — custom not-found page.
-- `styles.css` — shared styles.
-- `app-icon.png` — plugin icon.
-- `docs/` — Marketplace/site images.
+![Screen Share for Discord](docs/thumbnail.png)
 
-The plugin repository is private; only this site is public. The plugin is sold on
-Elgato Marketplace for **€3.99**.
+## The problem it solves
 
-## Local preview
+Discord can start a screen share, but it cannot choose *which* monitor to share. The official Discord plugin and the other Stream Deck plugins only offer a toggle.
 
-```powershell
-python -m http.server 8080
-# http://localhost:8080
-```
+Picking a monitor by hand means: alt-tab to Discord → open the share picker → switch to *Screen* → click the right thumbnail → press Go Live. Several steps, and easy to pick the wrong screen.
 
-Or open `index.html` directly.
+Screen Share for Discord turns that into one key press. It also fixes two related problems:
 
-## Deploy
+- **Windows renumbers displays.** `DISPLAY2` and `DISPLAY3` can swap after a reboot, sleep or monitor reconnect. Each key is bound to the **physical monitor**, so it keeps sharing the same screen.
+- **Wrong monitor after a change.** If the assigned monitor is disconnected, the key says *Screen unavailable* instead of silently sharing another one.
 
-GitHub Pages is served from the `main` branch root (`/`). Push to `main` and Pages
-rebuilds automatically. `.nojekyll` disables Jekyll processing.
+## Features
 
-## Links used in the Marketplace listing
+- **One key per monitor.** Choose the screen once in the key settings; every press shares exactly that monitor.
+- **Live status on the key.** `LIVE` while sharing, `Share` when idle — updated every few seconds, even if you stop the stream from Discord.
+- **Switch without cutting the stream.** Press another screen key and Discord changes the source; viewers never see the stream end.
+- **Never stops on a failed switch.** If Discord cannot complete the change, the current stream keeps running.
+- **Works with Discord in the foreground, minimized or hidden in the tray.** Discord is restored, focused and returned to its previous state automatically.
+- **Restores your window and focus.** The window you had in front gets the focus back.
+- **Does not change your voice channel.** It always uses the channel you are already in.
+- **Optional game source.** Share the active game instead of a monitor, auto-detected from known launchers or by name.
+- **Custom key text.** Automatic, or your own text with `{screen}`, `{state}` and `\n`.
+- **No account, no OAuth, no telemetry.** It drives Discord's own interface and collects nothing.
 
-- Support: `https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html`
-- Privacy: `https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html`
-- Issues: `https://github.com/frmjar/streamdeck-discord-screenshare-site/issues`
+## Requirements
+
+- Windows 10 or 11.
+- Stream Deck 7.1 or later.
+- Discord desktop app (Stable, PTB or Canary) and an active voice channel.
+- .NET Framework 4.8, included with supported Windows versions.
+
+## Install and use
+
+1. Buy and install **Screen Share for Discord** from [Elgato Marketplace](https://marketplace.elgato.com/stream-deck/plugins) (€3.99).
+2. Drag **Share Screen** onto a key.
+3. Open the key settings and choose the monitor. The list shows each screen's resolution.
+4. Join a Discord voice channel.
+5. Press the key. Discord's picker opens, the monitor is selected and Go Live is pressed automatically.
+6. Press the active key again to stop, or press another screen key to switch.
+
+Create one key per monitor if you switch often. The action is available in the actions list for any profile.
+
+## Key settings
+
+- **Source** — a specific screen, or the active game.
+- **Screen** — the monitor to share, shown with its resolution.
+- **Game** — optional name for the game source. Empty = auto-detect.
+- **On press** — toggle share/stop, share only, or stop only.
+- **Text** — custom key text. Supports `{screen}`, `{state}` and `\n`.
+- **Label** (advanced) — the exact label Discord uses for the screen, if it differs.
+- **Timeout** (advanced) — how long to wait for Discord's picker.
+
+Buttons in the panel: **Refresh** (detect monitors again), **Check** (read Discord status), **Test** (dry run, does not start a stream) and **Stop**.
+
+## Using it day to day
+
+- One key per monitor is the intended setup: **Screen 1**, **Screen 2**, **Screen 3**.
+- The key of the screen being shared shows **LIVE**.
+- Pressing another screen key switches the source without ending the stream.
+- If you stop the stream from Discord, the key returns to **Share** within a few seconds.
+- Discord can be visible, minimized or hidden in the tray. A minimized or hidden window appears briefly while the plugin works and then returns to its state.
+
+## Troubleshooting
+
+- **Discord offline** — open the Discord desktop app and sign in.
+- **“Join a voice call”** — screen sharing only works inside a Discord voice channel.
+- **“Screen unavailable”** — the monitor is disconnected or moved to another port. Open the key settings and choose it again.
+- **The picker does not open or no thumbnail is found** — update the plugin; if it persists, use **UIA diagnostics** in the panel and send the file with the log.
+- **Nothing happens** — Stream Deck and Discord must run as the same Windows user and with the same privilege level (both normal, or both elevated).
+- **The plugin does not appear** — restart Stream Deck and reinstall it from Marketplace.
+
+More help on the [support page](https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html).
+
+## Notes and limitations
+
+- The plugin shares an entire screen, not a window or an application.
+- Discord must be running and you must be connected to a voice channel.
+- Discord's interface can change between versions. If a button is not found, update the plugin.
+- Windows only; there is no macOS version.
+- A monitor must be connected. The key will not silently fall back to a different screen.
+- Some antivirus tools may warn about the small helper executable on first run.
+
+## Privacy
+
+The plugin does not collect, store, transmit or sell personal data. There is no account, analytics or telemetry. It only controls the Discord app on your computer and writes local diagnostic logs inside its own plugin folder.
+
+See the full [privacy policy](https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html).
+
+## Support
+
+Email **frmjar@gmail.com** or open an issue at <https://github.com/frmjar/streamdeck-discord-screenshare-site/issues>.
+
+Purchases, invoices and refunds are handled by Elgato Marketplace.
 
 ## Legal
 
-Not affiliated with or endorsed by Elgato, CORSAIR or Discord Inc. Stream Deck and
-Elgato are trademarks of CORSAIR Memory, Inc. Discord is a trademark of Discord Inc.
+Not affiliated with, endorsed by or sponsored by Discord Inc. Discord is a trademark of Discord Inc. Stream Deck and Elgato are trademarks of CORSAIR Memory, Inc.
