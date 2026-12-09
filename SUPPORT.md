@@ -16,6 +16,13 @@ The public support page is <https://frmjar.github.io/streamdeck-discord-screensh
 3. Choose the monitor in the key settings.
 4. Join a Discord voice channel and press the key.
 
+## Doubled audio
+
+If your voice or the Discord call is heard twice while sharing a full screen, turn off
+**Share audio** in Discord's Go Live dialog, or share the game in **Applications**
+instead of the whole screen. With OBS, avoid capturing Discord's desktop audio and use an
+application audio capture for the game.
+
 ## Report a problem
 
 Email **frmjar@gmail.com** or open an issue at

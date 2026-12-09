@@ -2,7 +2,7 @@
 
 Effective date: December 4, 2026
 
-Screen Share for Discord does not collect, store, transmit, or sell personal data. There is no account, no sign-in, no analytics, and no telemetry.
+Screen Share for Discord does not collect, store, transmit, or sell personal data. There is no separate account, no sign-in, no analytics, and no telemetry.
 
 ## What the plugin accesses
 

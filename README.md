@@ -11,7 +11,7 @@
 
 ## The problem it solves
 
-Discord can start a screen share, but it cannot choose *which* monitor to share. The official Discord plugin and the other Stream Deck plugins only offer a toggle.
+Discord can start a screen share, but its picker has no per-key memory. The official Discord plugin and the other Stream Deck plugins only offer a toggle.
 
 Picking a monitor by hand means: alt-tab to Discord → open the share picker → switch to *Screen* → click the right thumbnail → press Go Live. Several steps, and easy to pick the wrong screen.
 
@@ -24,14 +24,14 @@ Screen Share for Discord turns that into one key press. It also fixes two relate
 
 - **One key per monitor or game.** Choose the screen or game once in the key settings; every press shares exactly that source.
 - **Live status on the key.** `LIVE` while sharing, `Share` when idle — updated every few seconds, even if you stop the stream from Discord.
-- **Switch without cutting the stream.** Press another screen key and Discord changes the source; viewers never see the stream end.
+- **Switch without cutting the stream.** Press another screen key and Discord changes the source; viewers stay connected.
 - **Never stops on a failed switch.** If Discord cannot complete the change, the current stream keeps running.
 - **Works with Discord in the foreground, minimized or hidden in the tray.** Discord is restored, focused and returned to its previous state automatically.
 - **Restores your window and focus.** The window you had in front gets the focus back.
 - **Does not change your voice channel.** It always uses the channel you are already in.
 - **Optional game source.** Share a running game even when it is in the background. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.
 - **Custom key text.** Automatic, or your own text with `{screen}`, `{state}` and `\n`.
-- **No account, no OAuth, no telemetry.** It drives Discord's own interface and collects nothing.
+- **No separate account, OAuth or telemetry.** It drives the Discord interface you are already signed in to and collects nothing.
 
 ## Requirements
 

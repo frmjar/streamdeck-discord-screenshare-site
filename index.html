@@ -29,9 +29,9 @@
 				<div class="kicker">Stream Deck plugin · Windows</div>
 				<h1>The exact screen.<br />One key.</h1>
 				<p class="lead">
-					Discord can start a stream, but it cannot choose the monitor or game. Screen Share for
+					Discord can start a stream, but its picker has no per-key memory. Screen Share for
 					Discord shares the screen or running game you assign to each key — and switching
-					sources never stops the stream. Works with Discord visible, minimized or hidden in the tray.
+					sources keeps the stream running. Works with Discord visible, minimized or hidden in the tray.
 				</p>
 				<p class="price"><strong>€3.99</strong> · one-time purchase on Elgato Marketplace</p>
 				<div class="links">
@@ -71,7 +71,7 @@
 				<h2>What it does</h2>
 				<ul>
 					<li><strong>One key per monitor or game.</strong> Pick the screen or game once in the key settings; every press shares exactly that source.</li>
-					<li><strong>Switch without cutting the stream.</strong> If you are already sharing another screen, Discord swaps the source; viewers never see a cut.</li>
+					<li><strong>Switch without cutting the stream.</strong> If you are already sharing another screen, Discord swaps the source; viewers stay connected.</li>
 					<li><strong>Live state on the key.</strong> <code>LIVE</code> while sharing, <code>Share</code> when idle, updated every few seconds even if you stop the stream from Discord.</li>
 					<li><strong>Works minimized or hidden.</strong> Discord can be in the foreground, minimized, or hidden in the system tray.</li>
 					<li><strong>Stable binding.</strong> Keys are bound to the physical monitor, not to the <code>DISPLAYn</code> number, so Windows renumbering after a reboot does not move them to another screen.</li>
@@ -79,7 +79,7 @@
 					<li><strong>Safe fallback.</strong> It never presses Disconnect or opens the sound panel by mistake.</li>
 					<li><strong>Optional game source.</strong> Share a running game even when it is in the background. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.</li>
 					<li><strong>Custom key text.</strong> Automatic, or your own text with <code>{screen}</code>, <code>{state}</code> and <code>\n</code>.</li>
-					<li><strong>No account or telemetry.</strong> No OAuth, tokens or permissions; it drives Discord's own interface.</li>
+					<li><strong>No separate account or telemetry.</strong> No OAuth, tokens or extra permissions; it drives the Discord interface you are already signed in to.</li>
 				</ul>
 			</section>
 
@@ -93,7 +93,8 @@
 				</ul>
 				<div class="note">
 					The plugin controls Discord's interface through Windows UI Automation. It does not
-					use your Discord account, OAuth, tokens or extra permissions.
+					request a separate account, OAuth, tokens or extra permissions; it only drives the
+					Discord interface you are already signed in to.
 				</div>
 			</section>
 
