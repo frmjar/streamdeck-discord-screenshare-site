@@ -29,14 +29,13 @@
 				<div class="kicker">Stream Deck plugin · Windows</div>
 				<h1>The exact screen.<br />One key.</h1>
 				<p class="lead">
-					Discord can start a stream, but its picker has no per-key memory. Screen Share for
-					Discord shares the screen or running game you assign to each key — and switching
-					sources keeps the stream running. Works with Discord visible, minimized or hidden in the tray.
+					Discord has no per-key binding for a monitor or game. Screen Share for Discord
+					shares the screen or running game you assign to each key — and switching sources
+					keeps the stream running. Works with Discord visible, minimized or hidden in the tray.
 				</p>
-				<p class="price"><strong>€3.99</strong> · one-time purchase on Elgato Marketplace</p>
+				<p class="price"><strong>€3.99</strong> · one-time purchase</p>
 				<div class="links">
-					<a class="button primary" href="https://marketplace.elgato.com/stream-deck/plugins">Get it on Marketplace</a>
-					<a class="button" href="support.html">Support</a>
+					<a class="button primary" href="support.html">Support</a>
 					<a class="button" href="privacy.html">Privacy policy</a>
 				</div>
 			</div>
@@ -70,14 +69,14 @@
 			<section id="features">
 				<h2>What it does</h2>
 				<ul>
-					<li><strong>One key per monitor or game.</strong> Pick the screen or game once in the key settings; every press shares exactly that source.</li>
+					<li><strong>One key per monitor or game.</strong> Pick the screen or game once in the key settings; press once to select that source in Discord's picker and start sharing, press again to stop.</li>
 					<li><strong>Switch without cutting the stream.</strong> If you are already sharing another screen, Discord swaps the source; viewers stay connected.</li>
 					<li><strong>Live state on the key.</strong> <code>LIVE</code> while sharing, <code>Share</code> when idle, updated every few seconds even if you stop the stream from Discord.</li>
 					<li><strong>Works minimized or hidden.</strong> Discord can be in the foreground, minimized, or hidden in the system tray.</li>
 					<li><strong>Stable binding.</strong> Keys are bound to the physical monitor, not to the <code>DISPLAYn</code> number, so Windows renumbering after a reboot does not move them to another screen.</li>
-					<li><strong>Never stops on a failed switch.</strong> If Discord cannot complete a screen change, the current stream keeps running instead of being stopped.</li>
-					<li><strong>Safe fallback.</strong> It never presses Disconnect or opens the sound panel by mistake.</li>
-					<li><strong>Optional game source.</strong> Share a running game even when it is in the background. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.</li>
+					<li><strong>Keeps the stream on a failed switch.</strong> If Discord cannot complete a screen change, the current stream keeps running instead of being stopped.</li>
+					<li><strong>Go Live fallback.</strong> When choosing the Go Live button, it ignores Disconnect and sound-panel buttons.</li>
+					<li><strong>Optional game source.</strong> Share a running game even when it is in the background. Games in common launcher folders (Steam, Epic, GOG, Ubisoft, EA, Battle.net, Riot, Xbox, itch) and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3, PCSX2…) are recognized; you can also type the window title or the name shown in Discord's Applications tab.</li>
 					<li><strong>Custom key text.</strong> Automatic, or your own text with <code>{screen}</code>, <code>{state}</code> and <code>\n</code>.</li>
 					<li><strong>No separate account or telemetry.</strong> No OAuth, tokens or extra permissions; it drives the Discord interface you are already signed in to.</li>
 				</ul>
@@ -89,7 +88,7 @@
 					<li>Windows 10 or 11.</li>
 					<li>Stream Deck 7.1 or later.</li>
 					<li>Discord desktop app (Stable, PTB or Canary) and an active voice channel.</li>
-					<li>.NET Framework 4.8 (included with supported Windows versions).</li>
+					<li>The helper runs on .NET Framework 4.8, included with current Windows 10 and 11 builds.</li>
 				</ul>
 				<div class="note">
 					The plugin controls Discord's interface through Windows UI Automation. It does not
@@ -101,7 +100,7 @@
 			<section id="install">
 				<h2>Install and use</h2>
 				<ol>
-					<li>Install the plugin from Elgato Marketplace.</li>
+					<li>Install Screen Share for Discord on your Stream Deck.</li>
 					<li>Drag <strong>Share Screen</strong> onto a key.</li>
 					<li>Open the key settings and choose the monitor you want to share.</li>
 					<li>Join a Discord voice channel.</li>
@@ -145,7 +144,7 @@
 					<li>The default source shares an entire screen. The optional game source shares a running game through Discord's Applications tab, even when it is in the background.</li>
 					<li>Discord must be running and you must be connected to a voice channel.</li>
 					<li>Not affiliated with, endorsed by or sponsored by Discord Inc. Discord is a trademark of Discord Inc.</li>
-					<li>Stream Deck and Elgato are trademarks of CORSAIR Memory, Inc.</li>
+					<li>Stream Deck, Elgato and CORSAIR are trademarks of their respective owners.</li>
 				</ul>
 			</section>
 

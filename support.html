@@ -35,14 +35,14 @@
 					<li>Stream Deck 7.1 or later.</li>
 					<li>Discord desktop app (Stable, PTB or Canary).</li>
 					<li>An active voice channel or call.</li>
-					<li>.NET Framework 4.8, included with supported Windows versions.</li>
+					<li>The helper runs on .NET Framework 4.8, included with current Windows 10 and 11 builds.</li>
 				</ul>
 			</section>
 
 			<section>
 				<h2>Quick start</h2>
 				<ol>
-					<li>Install <strong>Screen Share for Discord</strong> from Elgato Marketplace.</li>
+					<li>Install <strong>Screen Share for Discord</strong> on your Stream Deck.</li>
 					<li>Drag <strong>Share Screen</strong> onto a key.</li>
 					<li>Open the key settings and choose the monitor. The list shows each screen's resolution.</li>
 					<li>Join a Discord voice channel.</li>
@@ -76,11 +76,14 @@
 				<details>
 					<summary>An emulator or game is not detected</summary>
 					<p>
-						Common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected
-						automatically. The game only needs to be running; it does not need to be in the
-						foreground. If yours is not detected, set <strong>Source</strong> to the active game
-						and type the window title, the emulator name, or the exact name Discord shows in its
-						<strong>Applications</strong> tab. The plugin matches partial names too.
+						Games in common launcher folders (Steam, Epic, GOG, Ubisoft, EA, Battle.net,
+						Riot, Xbox, itch) and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin,
+						RPCS3, PCSX2…) are recognized from their process path or as emulators. The game
+						window only needs to be open (visible or minimized); it does not need to be in
+						the foreground. If yours is not recognized, set <strong>Source</strong> to the
+						active game and type the window title, the emulator name, or the exact name
+						Discord shows in its <strong>Applications</strong> tab. The plugin matches
+						partial names too.
 					</p>
 				</details>
 
@@ -116,9 +119,9 @@
 				<details>
 					<summary>Switching screens stops the stream</summary>
 					<p>
-						Update to the latest version: switching should never stop the stream. If it still
-						happens, send the log and describe whether Discord was in the foreground,
-						minimized or hidden in the tray.
+						Update to the latest version: switching is designed to keep the current stream
+						running. If it still stops, send the log and describe whether Discord was in the
+						foreground, minimized or hidden in the tray.
 					</p>
 				</details>
 
@@ -133,7 +136,7 @@
 
 				<details>
 					<summary>The plugin does not appear in Stream Deck</summary>
-					<p>Restart Stream Deck and reinstall the plugin from Marketplace.</p>
+					<p>Restart Stream Deck and reinstall the plugin.</p>
 				</details>
 			</section>
 
@@ -157,7 +160,8 @@
 				</p>
 				<div class="note">
 					Please do not include personal files. The plugin log is enough; the UIA diagnostics
-					file may contain channel names visible in Discord, so review it before sending.
+					file may contain channel, server or other names visible in Discord, so review it
+					before sending.
 				</div>
 			</section>
 

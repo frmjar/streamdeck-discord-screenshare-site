@@ -3,7 +3,7 @@
 **Stream Deck plugin for Windows that shares the exact monitor or running game you choose in Discord with a single key press.**
 
 **Website:** <https://frmjar.github.io/streamdeck-discord-screenshare-site/>  
-**Marketplace:** [Elgato Marketplace](https://marketplace.elgato.com/stream-deck/plugins) · **€3.99**  
+**Price:** **€3.99** · one-time purchase  
 **Support:** [support page](https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html)  
 **Privacy:** [privacy policy](https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html)
 
@@ -11,9 +11,7 @@
 
 ## The problem it solves
 
-Discord can start a screen share, but its picker has no per-key memory. The official Discord plugin and the other Stream Deck plugins only offer a toggle.
-
-Picking a monitor by hand means: alt-tab to Discord → open the share picker → switch to *Screen* → click the right thumbnail → press Go Live. Several steps, and easy to pick the wrong screen.
+Discord has no per-key binding for a monitor or game. Picking a monitor by hand means: alt-tab to Discord → open the share picker → switch to *Screen* → click the right thumbnail → press Go Live. Several steps, and easy to pick the wrong screen.
 
 Screen Share for Discord turns that into one key press. It also fixes two related problems:
 
@@ -22,27 +20,27 @@ Screen Share for Discord turns that into one key press. It also fixes two relate
 
 ## Features
 
-- **One key per monitor or game.** Choose the screen or game once in the key settings; every press shares exactly that source.
+- **One key per monitor or game.** Choose the screen or game once in the key settings; press once to select that source in Discord's picker and start sharing, press again to stop.
 - **Live status on the key.** `LIVE` while sharing, `Share` when idle — updated every few seconds, even if you stop the stream from Discord.
 - **Switch without cutting the stream.** Press another screen key and Discord changes the source; viewers stay connected.
 - **Never stops on a failed switch.** If Discord cannot complete the change, the current stream keeps running.
 - **Works with Discord in the foreground, minimized or hidden in the tray.** Discord is restored, focused and returned to its previous state automatically.
 - **Restores your window and focus.** The window you had in front gets the focus back.
 - **Does not change your voice channel.** It always uses the channel you are already in.
-- **Optional game source.** Share a running game even when it is in the background. Steam-style games and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3…) are detected automatically; you can also type the window title or the name shown in Discord's Applications tab.
+- **Optional game source.** Share a running game even when it is in the background. Games in common launcher folders (Steam, Epic, GOG, Ubisoft, EA, Battle.net, Riot, Xbox, itch) and common emulators (Lichii, Ryujinx, Yuzu, Cemu, Dolphin, RPCS3, PCSX2…) are recognized; you can also type the window title or the name shown in Discord's Applications tab.
 - **Custom key text.** Automatic, or your own text with `{screen}`, `{state}` and `\n`.
-- **No separate account, OAuth or telemetry.** It drives the Discord interface you are already signed in to and collects nothing.
+- **No separate account, OAuth or telemetry.** It drives the Discord interface you are already signed in to and does not transmit personal data.
 
 ## Requirements
 
 - Windows 10 or 11.
 - Stream Deck 7.1 or later.
 - Discord desktop app (Stable, PTB or Canary) and an active voice channel.
-- .NET Framework 4.8, included with supported Windows versions.
+- The helper runs on .NET Framework 4.8, included with current Windows 10 and 11 builds.
 
 ## Install and use
 
-1. Buy and install **Screen Share for Discord** from [Elgato Marketplace](https://marketplace.elgato.com/stream-deck/plugins) (€3.99).
+1. Install **Screen Share for Discord** on your Stream Deck.
 2. Drag **Share Screen** onto a key.
 3. Open the key settings and choose the monitor. The list shows each screen's resolution.
 4. Join a Discord voice channel.
@@ -78,7 +76,7 @@ Buttons in the panel: **Refresh** (detect monitors again), **Check** (read Disco
 - **“Screen unavailable”** — the monitor is disconnected or moved to another port. Open the key settings and choose it again.
 - **The picker does not open or no thumbnail is found** — update the plugin; if it persists, use **UIA diagnostics** in the panel and send the file with the log.
 - **Nothing happens** — Stream Deck and Discord must run as the same Windows user and with the same privilege level (both normal, or both elevated).
-- **The plugin does not appear** — restart Stream Deck and reinstall it from Marketplace.
+- **The plugin does not appear** - restart Stream Deck and reinstall it.
 
 More help on the [support page](https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html).
 
@@ -93,7 +91,7 @@ More help on the [support page](https://frmjar.github.io/streamdeck-discord-scre
 
 ## Privacy
 
-The plugin does not collect, store, transmit or sell personal data. There is no account, analytics or telemetry. It only controls the Discord app on your computer and writes local diagnostic logs inside its own plugin folder.
+The plugin does not transmit or sell personal data. There is no separate account, analytics or telemetry. It only controls the Discord app on your computer and writes local diagnostic files inside its own plugin folder; those files can include visible channel, server or other names and are never uploaded automatically.
 
 See the full [privacy policy](https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html).
 
@@ -105,4 +103,4 @@ Purchases, invoices and refunds are handled by Elgato Marketplace.
 
 ## Legal
 
-Not affiliated with, endorsed by or sponsored by Discord Inc. Discord is a trademark of Discord Inc. Stream Deck and Elgato are trademarks of CORSAIR Memory, Inc.
+Not affiliated with, endorsed by or sponsored by Discord Inc. Discord is a trademark of Discord Inc. Stream Deck, Elgato and CORSAIR are trademarks of their respective owners.

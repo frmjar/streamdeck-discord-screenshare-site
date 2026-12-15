@@ -11,7 +11,7 @@ The public support page is <https://frmjar.github.io/streamdeck-discord-screensh
 
 ## Quick start
 
-1. Install the plugin from Elgato Marketplace.
+1. Install Screen Share for Discord on your Stream Deck.
 2. Drag **Share Screen** onto a key.
 3. Choose the monitor in the key settings.
 4. Join a Discord voice channel and press the key.
