@@ -3,7 +3,7 @@
 **Stream Deck plugin for Windows that shares the exact monitor or running game you choose in Discord with a single key press.**
 
 **Website:** <https://frmjar.github.io/streamdeck-discord-screenshare-site/>  
-**Price:** **€3.99** · one-time purchase  
+**Price:** **€4.99** · one-time purchase  
 **Support:** [support page](https://frmjar.github.io/streamdeck-discord-screenshare-site/support.html)  
 **Privacy:** [privacy policy](https://frmjar.github.io/streamdeck-discord-screenshare-site/privacy.html)
 
